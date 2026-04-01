@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "salon-preview",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "D:/Programming/Projects/adrienne_beauty_salon", "-l", "3456", "--no-clipboard"],
+      "port": 3456
+    }
+  ]
+}

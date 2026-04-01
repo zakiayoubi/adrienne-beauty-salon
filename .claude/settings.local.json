@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_Preview__preview_start",
+      "Bash(curl -L \"https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600&h=750&fit=crop\" -o gallery-styling-blowout.jpg)",
+      "Bash(curl -L \"https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&h=750&fit=crop\" -o gallery-coloring-brunette.jpg)",
+      "Bash(curl -L \"https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&h=750&fit=crop\" -o gallery-threading-brow.jpg)",
+      "Bash(curl -L \"https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=600&h=750&fit=crop\" -o gallery-coloring-balayage.jpg)",
+      "Bash(curl -L \"https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=600&h=750&fit=crop\" -o gallery-styling-waves.jpg)",
+      "Bash(gh auth:*)",
+      "Bash(wrangler --version)",
+      "Bash(wrangler whoami:*)"
+    ]
+  }
+}
